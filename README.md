@@ -8,8 +8,8 @@
 - 🌱 Buscando minha primeira oportunidade como desenvolvedora júnior
 
 <p align="left">
-  <a href="https://github.com/devrhayaneads-maker?tab=followers"><img alt="Seguidores" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/devrhayaneads-maker?color=bd93f9&labelColor=6272a4&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" /></a>
-  <a href="https://github.com/devrhayaneads-maker?tab=repositories&sort=stargazers"><img alt="Estrelas" title="Total de estrelas no GitHub" src="https://custom-icon-badges.demolab.com/github/stars/devrhayaneads-maker?color=ff79c6&labelColor=c45a9e&style=for-the-badge&logo=star&label=Estrelas&logoColor=white" /></a>
+  <a href="https://github.com/bolodicchocolate?tab=followers"><img alt="Seguidores" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/bolodicchocolate?color=bd93f9&labelColor=6272a4&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" /></a>
+  <a href="https://github.com/bolodicchocolate?tab=repositories&sort=stargazers"><img alt="Estrelas" title="Total de estrelas no GitHub" src="https://custom-icon-badges.demolab.com/github/stars/bolodicchocolate?color=ff79c6&labelColor=c45a9e&style=for-the-badge&logo=star&label=Estrelas&logoColor=white" /></a>
 </p>
 
 ---
@@ -21,10 +21,10 @@ Feitos no curso de Análise e Desenvolvimento de Sistemas da UNIVIÇOSA.
 | Projeto | O que é | Tecnologias |
 |---------|---------|-------------|
 | [DesapegaUai](https://github.com/DesapegaUai/DesapegaUai) · [site](https://desapegauai.com.br) | Marketplace de compra e venda de usados de Viçosa e região. Fui Product Owner e autora da maior parte do código | Node.js, Express, MySQL, React, Socket.IO, Playwright |
-| [MedConnect](https://github.com/devrhayaneads-maker/MedConnect) · [abrir](https://devrhayaneads-maker.github.io/MedConnect/) | App de agendamento de consultas com chat em tempo real | Flutter, Dart, Firebase |
-| [NOVABANK](https://github.com/devrhayaneads-maker/novabank) | Sistema bancário no terminal: contas, transferências, extrato e dados salvos em arquivo | C++ |
-| [Site pessoal](https://github.com/devrhayaneads-maker/site-pessoal-codeigniter) | Site em português e inglês com login e painel administrativo | PHP, CodeIgniter 4, MySQL |
-| [Citrax Energy](https://github.com/devrhayaneads-maker/citrax-energy) · [abrir](https://devrhayaneads-maker.github.io/citrax-energy/) | Landing page de uma marca fictícia de energético | HTML, CSS, JavaScript |
+| [MedConnect](https://github.com/bolodicchocolate/MedConnect) · [abrir](https://bolodicchocolate.github.io/MedConnect/) | App de agendamento de consultas com chat em tempo real | Flutter, Dart, Firebase |
+| [NOVABANK](https://github.com/bolodicchocolate/novabank) | Sistema bancário no terminal: contas, transferências, extrato e dados salvos em arquivo | C++ |
+| [Site pessoal](https://github.com/bolodicchocolate/site-pessoal-codeigniter) | Site em português e inglês com login e painel administrativo | PHP, CodeIgniter 4, MySQL |
+| [Citrax Energy](https://github.com/bolodicchocolate/citrax-energy) · [abrir](https://bolodicchocolate.github.io/citrax-energy/) | Landing page de uma marca fictícia de energético | HTML, CSS, JavaScript |
 
 ### 🤖 Linguagens e Tecnologias
 
@@ -50,8 +50,8 @@ Feitos no curso de Análise e Desenvolvimento de Sistemas da UNIVIÇOSA.
 ### 📊 Estatísticas
 
 <p align="left">
-  <img alt="Estatísticas do GitHub" height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=devrhayaneads-maker&theme=dracula" />
-  <img alt="Linguagens mais usadas" height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=devrhayaneads-maker&theme=dracula" />
+  <img alt="Estatísticas do GitHub" height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bolodicchocolate&theme=dracula" />
+  <img alt="Linguagens mais usadas" height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bolodicchocolate&theme=dracula" />
 </p>
 
 ### 📫 Contato
@@ -64,7 +64,7 @@ Feitos no curso de Análise e Desenvolvimento de Sistemas da UNIVIÇOSA.
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devrhayaneads-maker/devrhayaneads-maker/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devrhayaneads-maker/devrhayaneads-maker/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/devrhayaneads-maker/devrhayaneads-maker/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bolodicchocolate/bolodicchocolate/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bolodicchocolate/bolodicchocolate/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/bolodicchocolate/bolodicchocolate/output/pacman-contribution-graph.svg">
 </picture>
